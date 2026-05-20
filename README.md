@@ -61,5 +61,13 @@ The system generates several analytical charts, including:
 - `comparison_success_rate.png`: Bar charts comparing BFS, A*, and DQN in static and dynamic environments.
 - `comparison_paths.png`: Side-by-side trajectory visualizations.
 
+<img width="2084" height="1475" alt="marl_training_rewards" src="https://github.com/user-attachments/assets/a226ce82-3dc3-45f3-a8bc-a5b10cbf4a70" />
+<img width="1670" height="1182" alt="path_density_heatmap" src="https://github.com/user-attachments/assets/d6dc6204-ecc8-499b-b6c9-26b9f24b66d6" />
+<img width="3135" height="1035" alt="comparison_paths" src="https://github.com/user-attachments/assets/ef2e57cb-3a77-4d69-afa3-04d43b76cda4" />
+<img width="2084" height="732" alt="training_loss" src="https://github.com/user-attachments/assets/90a8d31b-280d-4c12-836c-7d86f1ed551c" />
+<img width="2084" height="881" alt="collision_analysis" src="https://github.com/user-attachments/assets/e1fa85ee-c6ba-422d-b94f-960f11029b9e" />
+
+
+
 ## License
 MIT License
