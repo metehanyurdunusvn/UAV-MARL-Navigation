@@ -1,5 +1,7 @@
 # Autonomous Systems: UAV Multi-Agent Reinforcement Learning (MARL)
 
+<img width="1280" height="720" alt="lastpartt" src="https://github.com/user-attachments/assets/8f0ca344-1acb-483a-baba-302e7ecd8eb6" />
+
 This project demonstrates a Multi-Agent Reinforcement Learning (MARL) approach to autonomous UAV navigation in a hostile environment. It compares the performance of a learned Deep Q-Network (DQN) policy against classical pathfinding algorithms (BFS, A*) under both static and dynamic adversarial conditions.
 
 ## Project Overview
